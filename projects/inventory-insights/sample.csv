@@ -1,0 +1,4 @@
+sku,name,stock,reorder_point,unit_cost
+P001,Ceramic planter,12,20,8.50
+P002,Desk organizer,45,15,4.25
+P003,Travel pouch,2,10,12.00
