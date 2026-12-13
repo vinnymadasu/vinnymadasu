@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><p class="eyebrow">CAREER WORKSPACE</p><h1>Application tracker</h1><p>Track opportunities from discovery to decision.</p></header>
+<section id="metrics" class="metrics" aria-label="Application metrics"></section>
+<section class="panel">
+<h2>Add an opportunity</h2>
+<form id="add"><label>Company<input name="company" required placeholder="Company name" maxlength="120"></label>
+<label>Role<input name="role" required placeholder="Software engineer" maxlength="150"></label>
+<button>Add application</button></form>
+<p id="message" aria-live="polite"></p>
+</section>
+<section class="panel"><div class="toolbar"><h2>Your pipeline</h2><button id="export" class="secondary">Export JSON</button></div>
+<div class="filters"><label>Search<input id="search" placeholder="Company or role"></label>
+<label>Status<select id="filter"><option>All</option></select></label></div>
+<div id="list" class="list"></div></section>
+<footer>Data stays in your browser. Export a backup whenever needed.</footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
